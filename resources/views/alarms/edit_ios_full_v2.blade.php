@@ -992,7 +992,7 @@ function closePage(){
 
   // если ничего не меняли
   if(currentState === originalState){
-    window.location.href = '/alarms';
+    window.location.href = @json(route('alarms.index'));
     return;
   }
 
@@ -1190,7 +1190,7 @@ function hideConfirm(){
 }
 
 function discardChanges(){
-  window.location.href = '/alarms';
+  window.location.href = @json(route('alarms.index'));
 }
 
 </script>

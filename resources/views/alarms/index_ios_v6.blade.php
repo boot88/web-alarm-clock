@@ -84,6 +84,7 @@ const taskImportUrl = @json(route('items.import-local'));
 const taskEditUrl = @json(route('items.edit', ['section' => 'tasks', 'item' => '__ITEM_ID__']));
 const taskDeleteUrl = @json(route('items.destroy', ['section' => 'tasks', 'item' => '__ITEM_ID__']));
 const alarmToggleUrl = @json(route('alarms.toggle-enabled', ['alarm' => '__ALARM_ID__']));
+const alarmEditUrl = @json(route('alarms.edit', ['alarm' => '__ALARM_ID__']));
 
 const escapeHtml = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const categories = () => ['Все', ...new Set(tasks.map(task => task.category || 'Общие'))];
@@ -152,7 +153,7 @@ async function toggleAlarm(element, id){
         if (!response.ok) throw new Error();
     } catch (_) { element.classList.toggle('active', oldState); element.closest('.alarm').classList.toggle('disabled', !oldState); element.setAttribute('aria-checked', String(oldState)); alarms = alarms.map(alarm => Number(alarm.id) === Number(id) ? {...alarm, enabled:oldState} : alarm); computeNextText(); }
 }
-function editAlarm(id){ window.location = `/alarms/${id}/edit`; }
+function editAlarm(id){ window.location = alarmEditUrl.replace('__ALARM_ID__', id); }
 function toggleClock(){ digital=!digital; document.getElementById('clockCanvas').style.display=digital?'none':'block'; document.getElementById('digital').style.display=digital?'flex':'none'; }
 function nowInTimezone(){ return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Novosibirsk'})); }
 function drawClock(){

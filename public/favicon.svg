@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Будильник">
+  <rect width="64" height="64" rx="14" fill="#007aff"/>
+  <g fill="#ffffff">
+    <circle cx="32" cy="34" r="18"/>
+    <ellipse cx="15" cy="20" rx="6.5" ry="4.2" transform="rotate(-34 15 20)"/>
+    <ellipse cx="49" cy="20" rx="6.5" ry="4.2" transform="rotate(34 49 20)"/>
+    <rect x="12.5" y="45" width="7" height="9" rx="3.5" transform="rotate(-22 16 49.5)"/>
+    <rect x="44.5" y="45" width="7" height="9" rx="3.5" transform="rotate(22 48 49.5)"/>
+    <rect x="26" y="10" width="12" height="4.5" rx="2.25"/>
+  </g>
+  <g fill="none" stroke="#007aff" stroke-width="3.4" stroke-linecap="round">
+    <path d="M32 34V22.5"/>
+    <path d="M32 34l8.5 5"/>
+  </g>
+  <circle cx="32" cy="34" r="1.9" fill="#007aff"/>
+</svg>

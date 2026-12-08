@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Органайзер')</title>
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
+    <link rel="alternate icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+    <meta name="theme-color" content="#007aff">
     <style>
         :root{color-scheme:light;--bg:#f5f5f7;--card:#fff;--line:#e5e5ea;--text:#111;--muted:#6e6e73;--blue:#007aff;--red:#c62828;--green:#248a3d}
         *{box-sizing:border-box}
