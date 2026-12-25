@@ -3,6 +3,15 @@
 @section('title', $sectionTitle)
 @section('header', $sectionTitle)
 
+@section('page-actions')
+    @if($section === 'programs')
+        <form method="POST" action="{{ route('programs.lock') }}" class="inline-form">
+            @csrf
+            <button class="btn" type="submit">Заблокировать</button>
+        </form>
+    @endif
+@endsection
+
 @section('content')
 <style>
     .section-grid{display:grid;grid-template-columns:minmax(280px,360px) minmax(0,1fr);gap:18px;align-items:start}
